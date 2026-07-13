@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+    <form action="/new_game" method="post">
+        <input type="submit" value="New Game">
+    </form>
+    <a href="{{ url_for('play', game_id=1) }}">Test Game</a>
+</body>
+</html>

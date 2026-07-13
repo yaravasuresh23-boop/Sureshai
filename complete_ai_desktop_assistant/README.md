@@ -1,0 +1,1 @@
+AI Desktop Assistant is a simple AI assistant built with Python and Tkinter. It can understand voice commands and respond accordingly. The assistant can greet the user, tell the current time, and exit the application. The user can interact with the assistant using voice commands or by typing in the text box.

@@ -1,0 +1,15 @@
+Note that the assets folder should be created manually and qrcode.png will be saved there once generated.
+
+However this can be achieved with Python alone without using the above code for generating images.
+
+The assets folder can also be created manually.
+
+Note: Create a folder named 'templates' and inside 'templates' folder create 'index.html'. Create another folder named 'static' and inside it create 'style.css' for styling if needed.
+
+Create 'assets' folder for storing the generated images. For simplicity and following the exact format, the folder creation has been left to the user. The files are provided as requested.
+
+In the above files replace "app" with the actual name of your application, and run the application. Then use Postman to send a post request to the desired endpoint.
+
+For the application to work, ensure you're running it with a compatible version of Python, and the required packages have been installed with pip. The package list includes flask, flask_sqlalchemy, pillow, qrcode. 
+
+Run by saving all of these files in one folder and executing "python app.py". The "app.py" file contains the main application.

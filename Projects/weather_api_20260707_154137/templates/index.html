@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+</head>
+<body>
+    <h1>Weather App</h1>
+    <form action="/weather" method="get">
+        <input type="submit" value="Get Weather">
+    </form>
+    <div id="weather-data"></div>
+
+    <script>
+        fetch('/weather')
+        .then(response => response.json())
+        .then(data => {
+            const weatherData = data.weather;
+            const weatherDiv = document.getElementById('weather-data');
+            weatherDiv.innerHTML = '';
+            weatherData.forEach(weather => {
+                const weatherElement = document.createElement('p');
+                weatherElement.textContent = `City: ${weather.city}, Temperature: ${weather.temperature}, Humidity: ${weather.humidity}`;
+                weatherDiv.appendChild(weatherElement);
+            });
+        });
+    </script>
+</body>
+</html>

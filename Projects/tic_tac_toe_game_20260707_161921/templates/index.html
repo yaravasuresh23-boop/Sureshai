@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe</title>
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+    <form action="/move" method="post">
+        {% for i in range(9) %}
+            <button type="submit" name="move" value="{{ i }}" {% if game.board[i] != ' ' %}disabled{% endif %}>
+                {{ game.board[i] if game.board[i] != ' ' else '' }}
+            </button>
+        {% endfor %}
+        <input type="hidden" name="game_id" value="{{ game.id }}">
+    </form>
+</body>
+</html>

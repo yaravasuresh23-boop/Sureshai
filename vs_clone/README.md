@@ -1,0 +1,1 @@
+VS Code Clone project using Tkinter library. Simple text editor with basic functionality.

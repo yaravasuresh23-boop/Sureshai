@@ -1,0 +1,1 @@
+Weather API project using Flask and SQLite. The project provides a simple API to get the weather data for a given city. The data is stored in a SQLite database and can be retrieved using the /weather endpoint. The project also includes a simple web interface to interact with the API.

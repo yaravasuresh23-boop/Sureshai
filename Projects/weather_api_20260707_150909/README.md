@@ -1,0 +1,1 @@
+This is a simple weather API built using Flask. It provides endpoints to create, read, update and delete weather data for different cities.

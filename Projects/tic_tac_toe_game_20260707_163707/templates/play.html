@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe - Play</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Tic Tac Toe - Play</h1>
+    <h2>Current Player: {{ game.player_turn }}</h2>
+    <form action="" method="post">
+        {% for i in range(0, 9) %}
+            <input type="radio" name="move" value="{{ i }}" id="move-{{ i }}">
+            <label for="move-{{ i }}">{{ game.board[i] }}</label>
+        {% endfor %}
+        <input type="submit" value="Make Move">
+    </form>
+    <a href="{{ url_for('delete', game_id=game.id) }}">Delete Game</a>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Chatbot</h1>
+    <form id="chat-form">
+        <input type="text" id="message" placeholder="Type a message...">
+        <button type="submit">Send</button>
+    </form>
+    <div id="chat-log"></div>
+
+    <script>
+        const form = document.getElementById('chat-form');
+        const chatLog = document.getElementById('chat-log');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const message = document.getElementById('message').value;
+            const response = await fetch('/chat', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ message: message })
+            });
+            const jsonData = await response.json();
+            chatLog.innerHTML += `<p>You: ${message}</p><p>Chatbot: ${jsonData.response}</p>`;
+            document.getElementById('message').value = '';
+        });
+    </script>
+</body>
+</html>

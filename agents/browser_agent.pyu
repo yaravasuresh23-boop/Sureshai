@@ -1,0 +1,4 @@
+from commands.search import search_web
+
+def browser_agent(text):
+    return search_web(text)

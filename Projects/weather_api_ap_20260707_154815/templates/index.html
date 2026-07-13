@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather API</title>
+</head>
+<body>
+    <h1>Weather API</h1>
+    <form action="/weather" method="get">
+        <input type="text" name="city" placeholder="City name">
+        <input type="submit" value="Get weather">
+    </form>
+    <ul>
+    {% for city in cities %}
+        <li>{{ city.name }} - Temperature: {{ city.temperature }} - Humidity: {{ city.humidity }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>

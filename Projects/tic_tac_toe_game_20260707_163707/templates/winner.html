@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe - Winner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Tic Tac Toe - Winner</h1>
+    <h2>Player {{ game.winner }} wins!</h2>
+    <a href="{{ url_for('index') }}">New Game</a>
+</body>
+</html>

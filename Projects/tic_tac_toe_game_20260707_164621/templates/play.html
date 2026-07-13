@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Game {{ game_id }}</h1>
+    <form method="post" action="{{ url_for('update', game_id=game_id) }}">
+        {% for i in range(9) %}
+            <input type="text" name="cell_{{ i }}" value="{{ game_state[i] }}" size="1">
+            {% if (i+1)%3==0 %}
+                <br>
+            {% endif %}
+        {% endfor %}
+        <input type="submit" value="Update Game">
+    </form>
+</body>
+</html>

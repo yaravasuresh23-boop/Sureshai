@@ -1,0 +1,1 @@
+Project description: A simple calculator application built with tkinter.

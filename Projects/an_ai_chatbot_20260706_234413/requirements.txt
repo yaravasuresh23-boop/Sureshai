@@ -1,0 +1,7 @@
+flask
+flask_sqlalchemy
+nltk
+numpy
+keras
+pickle
+json

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <div id="board">
+        {% for i in range(9) %}
+            <div>
+                <form action="" method="post">
+                    <input type="hidden" name="move" value="{{ i }}">
+                    <input type="submit" value="{{ game.board[i] if game.board[i] != '-' else ' ' }}" style="width: 90px; height: 90px; font-size: 36px;">
+                </form>
+            </div>
+        {% endfor %}
+    </div>
+    <a href="{{ url_for('reset', game_id=game.id) }}">Reset</a>
+{% endblock %}

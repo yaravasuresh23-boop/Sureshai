@@ -1,0 +1,1 @@
+Project description: A simple weather API app built with Flask and SQLite. The app allows users to retrieve weather data for different cities. The data is stored in a SQLite database and can be accessed through a RESTful API. The app also includes a web interface to display the weather data.
